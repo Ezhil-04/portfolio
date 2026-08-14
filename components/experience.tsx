@@ -32,7 +32,7 @@ export const Experience = () => {
       </motion.div>
 
       {/* Experience Grid */}
-      <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3">
+      <div className="mt-12 grid grid-cols-1 gap-8 min-[1200px]:grid-cols-3">
         {workExperience.map((experience, index) => (
           <motion.div
             key={experience.id}
@@ -50,7 +50,6 @@ export const Experience = () => {
             <Button
               borderRadius="1.75rem"
               className="
-                h-[400px]
                 w-full
                 border
                 border-white/10
@@ -61,10 +60,10 @@ export const Experience = () => {
                 hover:border-white/20
                 hover:shadow-[0_0_28px_rgba(139,92,246,0.22)]
                 dark:border-white/10
-
-                sm:h-[380px]
-                md:h-[400px]
-                xl:h-[420px]
+                min-[1200px]:h-[450px]
+                min-[1200px]:min-h-[450px]
+                max-[1199px]:h-auto
+                max-[1199px]:min-h-auto
               "
               duration={12000 + index * 1000}
             >
